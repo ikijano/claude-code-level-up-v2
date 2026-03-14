@@ -746,6 +746,7 @@ One card per dimension. Score determines the accent color:
   <div class="footer">
     <div>level-up v2 -- multi-dimensional assessment</div>
     <div class="cta">Run /level-up-v2 again after changes to see your shape evolve.</div>
+    <div style="margin-top: 8px;"><a href="https://github.com/ikijano/claude-code-level-up-v2">github.com/ikijano/claude-code-level-up-v2</a></div>
   </div>
 
 </div>
@@ -867,5 +868,6 @@ If yes, execute. If no, end with the roadmap summary.
 ---
 
 **Version:** 2.0.0
+**Repo:** [github.com/ikijano/claude-code-level-up-v2](https://github.com/ikijano/claude-code-level-up-v2)
 **Evolved from the GenAI Circle's level-up v1** (thegenaicircle.com)
 **Redesigned around multi-dimensional assessment because real mastery isn't linear.**
